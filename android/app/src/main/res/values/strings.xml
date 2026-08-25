@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhoneInfoga</string>
+
+    <string name="scan_title">Scan</string>
+    <string name="settings_title">Settings</string>
+    <string name="about_title">About</string>
+
+    <string name="number_label">Phone number</string>
+    <string name="number_hint">+33 6 12 34 56 78</string>
+    <string name="number_helper">International format, country code included.</string>
+    <string name="number_invalid">Not a valid phone number.</string>
+
+    <string name="action_scan">Scan</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_copy">Copy JSON</string>
+    <string name="action_share">Share</string>
+    <string name="action_open">Open</string>
+
+    <string name="status_running">Running</string>
+    <string name="status_done">Done</string>
+    <string name="status_skipped">Skipped</string>
+    <string name="status_failed">Failed</string>
+
+    <string name="empty_results">Enter a number and tap Scan.</string>
+    <string name="copied">Copied to clipboard</string>
+
+    <string name="settings_credentials">Credentials</string>
+    <string name="settings_scanners">Scanners</string>
+    <string name="settings_numverify_key">Numverify API key</string>
+    <string name="settings_google_key">Google API key</string>
+    <string name="settings_google_cx">Google CSE engine ID (cx)</string>
+    <string name="settings_credentials_note">Keys are stored in this app\'s private storage and are only sent to the service they belong to.</string>
+    <string name="settings_scanners_note">Disabled scanners are skipped entirely.</string>
+
+    <string name="about_legal_title">Use it lawfully</string>
+    <string name="about_legal_body">PhoneInfoga gathers information that is already public. Scanning a number you have no relationship with may still be regulated where you live, and harassment or stalking is illegal everywhere. You are responsible for how you use this app.</string>
+    <string name="about_license">Licensed under the GNU General Public License v3.0.</string>
+    <string name="about_upstream">Built on sundowndev/phoneinfoga.</string>
+</resources>

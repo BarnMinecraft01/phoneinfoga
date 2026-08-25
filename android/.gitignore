@@ -1,0 +1,14 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Produced by scripts/build-android-aar.sh, not checked in.
+/libs/*.aar
+/libs/*-sources.jar

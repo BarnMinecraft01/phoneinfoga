@@ -48,6 +48,15 @@ This project is stable but unmaintained. Upcoming bugs won't be fixed and reposi
 - Use the graphical user interface to run scans from the browser
 - Programmatic usage with the [REST API](https://petstore.swagger.io/?url=https://raw.githubusercontent.com/sundowndev/phoneinfoga/master/web/docs/swagger.yaml) and [Go modules](https://pkg.go.dev/github.com/sundowndev/phoneinfoga/v2)
 
+## Android app
+
+This fork adds a native Android front-end. The Go engine is compiled into the
+app with `gomobile` and called directly over JNI, so scans run on the device —
+no bundled web server, no WebView, no remote backend.
+
+See [`android/README.md`](./android/README.md) for the architecture and build
+instructions, or grab an APK from the `Android` GitHub Actions workflow.
+
 ## Anti-features
 
 - Does not claim to provide relevant or verified data, it's just a tool !
